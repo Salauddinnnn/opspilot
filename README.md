@@ -202,8 +202,3 @@ http://localhost:8000/docs
 # Author
 
 **Salauddin**
-
-
-# License
-
-This project is intended for educational and portfolio purposes.
